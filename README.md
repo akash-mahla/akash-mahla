@@ -1,4 +1,4 @@
-# Hi there, I'm Akash Deep Singh 👋
+# Hi there, I'm Akashdeep Singh 👋
 
 <div align="center">
   
